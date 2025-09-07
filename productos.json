@@ -1,0 +1,19 @@
+[
+  {
+    "nombre": "acetaminofen",
+    "descripcion": "mamañema",
+    "categoria": "Medicamentos (sólidos)",
+    "presentacion": "Tableta",
+    "cantidad_por_presentacion": 15,
+    "unidad_medida": "mg",
+    "precio_compra": 503.2320620555915,
+    "precio_venta": 655,
+    "cantidad": 1547,
+    "fecha_vencimiento": "5020-12-12",
+    "lote": "15",
+    "temperatura": "25",
+    "condiciones": "optimas",
+    "medicamento_controlado": true,
+    "proveedor": "Jeff_sinmas"
+  }
+]

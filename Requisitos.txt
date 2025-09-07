@@ -1,0 +1,3 @@
+1. Instalar la libreria Flask
+	pip install flask falsk-cors
+2. Ejecutar el programa entrar a la consola de vsc y ejecutar: python app.py
